@@ -24,7 +24,7 @@ window.BDAY_CONFIG = {
   lights: "",            // what the sign spells at the big moment.
                          // "" = her name. Up to 20 letters; spaces allowed.
                          // Examples: "BAABYY", "HBD BABY". Two words can wrap to two lines.
-  portrait: "assets/images/person.png",   // her picture for the "Starring" slide. "" = none
+  portrait: "assets/images/sadaf.jpeg",   // her picture for the "Starring" slide. "" = none
 
   /* ---------- 2. Who it's from -------------------------------------------- */
   from: "Apka Jaanu",              // your name. "" = your name is never shown anywhere
